@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "kbrRuvCEOAi9XfFw12skE"
+uri = "file://artifacts/mobile/assets/images/icon.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "TBDnXGkkI-_h-u_gfQtE4"
+uri = "file://artifacts/mobile/assets/images/cat_cranes.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "TLP49C--WiKA3BOD8OJlS"
+uri = "file://artifacts/mobile/assets/images/cat_generators.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "K6YkQ9fAuWQAWjN-8q8bi"
+uri = "file://artifacts/mobile/assets/images/cat_dj.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "gLiQKvZ4pmkq9Jy0OGif1"
+uri = "file://artifacts/mobile/assets/images/cat_cameras.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "TsPXxtYLR4FIgOskXd5Z4"
+uri = "file://artifacts/mobile/assets/images/cat_bikes.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "rYySoBFqGISqOA9zhbY5u"
+uri = "file://artifacts/mobile/assets/images/cat_lighting.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Rux8iaD1cDOG9M3AhCDus"
+uri = "file://artifacts/mobile/assets/images/hero_banner.png"
+type = "image"
+title = "generated_image"
